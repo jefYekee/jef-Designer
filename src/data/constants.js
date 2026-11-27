@@ -199,6 +199,11 @@ export const projects = [
     image: require("../assest/flyers/Astronaut-poster.webp"),
 
     images: [
+      require("../assest/carousel/c1.png"),
+      require("../assest/carousel/c2.png"),
+      require("../assest/carousel/c3.png"),
+      require("../assest/carousel/c4.jpg"),
+      
       require("../assest/flyers/Astronaut-poster.webp"),
       require("../assest/flyers/Relaxed-me.webp"),
       require("../assest/flyers/marketing.webp"),
