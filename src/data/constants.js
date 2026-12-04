@@ -196,14 +196,13 @@ export const projects = [
     title: "Creative Flyers, Banners, Posters Showcase",
     description:
       "Explore a selection of flyers, posters, and banners designed to communicate ideas clearly and make a strong visual impact. Each piece combines creativity, layout, typography, and brand style to create designs that are both attractive and effective.",
-    image: require("../assest/flyers/Astronaut-poster.webp"),
+    image: require("../assest/carousel/c1.png"),
 
     images: [
       require("../assest/carousel/c1.png"),
       require("../assest/carousel/c2.png"),
       require("../assest/carousel/c3.png"),
       require("../assest/carousel/c4.jpg"),
-      
       require("../assest/flyers/Astronaut-poster.webp"),
       require("../assest/flyers/Relaxed-me.webp"),
       require("../assest/flyers/marketing.webp"),
